@@ -1,0 +1,425 @@
+[
+  {
+    "id": "a14f2307-9851-4460-8a52-e46794ca2731",
+    "name": "Landing Page 1",
+    "type": "landing",
+    "next": "7e02adf2-60dd-4618-920f-df76ef064b34",
+    "children": [
+      {
+        "id": "85274346-b851-49fc-9442-7e229dc6657c",
+        "name": "Category Page 1",
+        "type": "category",
+        "next": "8dfb36fc-87f3-4f58-9d02-ae4cc0805f69",
+        "children": [],
+        "comment": "This is a comment for Category Page 1."
+      },
+      {
+        "id": "4ceba99f-133a-4c63-9ead-9116d78d7a2a",
+        "name": "Category Page 2",
+        "type": "category",
+        "next": "2d655834-b2ed-4e3b-84ec-52324d01bdca",
+        "children": [],
+        "comment": "This is a comment for Category Page 2."
+      },
+      {
+        "id": "e2cc5d49-aecc-4bb1-9230-5415b9468434",
+        "name": "Category Page 3",
+        "type": "category",
+        "next": "c27a319d-fc98-4cb7-a065-a13361e560e1",
+        "children": [
+          {
+            "id": "b999ab8e-a9a0-40a5-b28b-6d57c8e91878",
+            "name": "Go to cart Page 3",
+            "type": "go_to_cart",
+            "next": "4fe1e612-f317-4bd3-bc63-7fb4e62b049d",
+            "children": [
+              {
+                "id": "05173374-470f-4c9e-a81a-38129c2510f5",
+                "name": "View details Page 6",
+                "type": "view_details",
+                "next": "86629ec2-5d06-4681-b3c6-ca434ffad18b",
+                "children": [],
+                "comment": "This is a comment for View details Page 6."
+              },
+              {
+                "id": "4ed6cd6c-e705-4fc7-9146-ec46591c2251",
+                "name": "View details Page 7",
+                "type": "view_details",
+                "next": "05acd5f5-0210-4a9f-b14f-9fddd773918c",
+                "children": [
+                  {
+                    "id": "ca719d5b-a1a7-4aba-985e-3942f70873a4",
+                    "name": "Purchase Page 2",
+                    "type": "purchase",
+                    "next": "f8626c46-5cb3-45d9-a065-760f85776426",
+                    "children": [
+                      {
+                        "id": "bdc3af7a-0712-4a94-950a-6ae140e90225",
+                        "name": "Order confirmation Page 1",
+                        "type": "order_confirmation",
+                        "next": null,
+                        "children": [],
+                        "comment": "This is a comment for Order confirmation Page 1."
+                      },
+                      {
+                        "id": "0e239845-9a60-4c9f-8a16-af677423811a",
+                        "name": "Blog Page 4",
+                        "type": "blog",
+                        "next": null,
+                        "children": [],
+                        "comment": "This is a comment for Blog Page 4."
+                      },
+                      {
+                        "id": "6218cb82-2fd5-4129-8f09-abe0e65b42c2",
+                        "name": "Other Page 3",
+                        "type": "other",
+                        "next": null,
+                        "children": [],
+                        "comment": "This is a comment for Other Page 3."
+                      }
+                    ],
+                    "comment": "This is a comment for Purchase Page 2."
+                  },
+                  {
+                    "id": "73be18db-2871-4d53-b880-c1b73be91888",
+                    "name": "Account Page 2",
+                    "type": "account",
+                    "next": null,
+                    "children": [],
+                    "comment": "This is a comment for Account Page 2."
+                  }
+                ],
+                "comment": "This is a comment for View details Page 7."
+              }
+            ],
+            "comment": "This is a comment for Go to cart Page 3."
+          }
+        ],
+        "comment": "This is a comment for Category Page 3."
+      },
+      {
+        "id": "d276ca2a-c21b-4cd3-b104-d261df5d1543",
+        "name": "Category Page 4",
+        "type": "category",
+        "next": "8dfb36fc-87f3-4f58-9d02-ae4cc0805f69",
+        "children": [],
+        "comment": "This is a comment for Category Page 4."
+      },
+      {
+        "id": "201d86a7-ccad-4dde-827f-2495eddf5083",
+        "name": "Category Page 5",
+        "type": "category",
+        "next": "c27a319d-fc98-4cb7-a065-a13361e560e1",
+        "children": [
+          {
+            "id": "2d655834-b2ed-4e3b-84ec-52324d01bdca",
+            "name": "Go to cart Page 2",
+            "type": "go_to_cart",
+            "next": "51b214e6-9e99-499a-957a-328b2e809446",
+            "children": [
+              {
+                "id": "4fe1e612-f317-4bd3-bc63-7fb4e62b049d",
+                "name": "View details Page 3",
+                "type": "view_details",
+                "next": "f1bd5d72-e442-4aa1-a050-36317e9360b1",
+                "children": [
+                  {
+                    "id": "1b9b9f2a-9474-4c46-b392-99ffae889539",
+                    "name": "Support Page 3",
+                    "type": "support",
+                    "next": null,
+                    "children": [
+                      {
+                        "id": "f23d74b9-e759-4c38-ba21-d6ad038c7452",
+                        "name": "Blog Page 1",
+                        "type": "blog",
+                        "next": null,
+                        "children": [
+                          {
+                            "id": "90d5cf6c-69e1-450c-a781-d07aea5b9acf",
+                            "name": "Account Page 4",
+                            "type": "account",
+                            "next": null,
+                            "children": [],
+                            "comment": "This is a comment for Account Page 4."
+                          }
+                        ],
+                        "comment": "This is a comment for Blog Page 1."
+                      }
+                    ],
+                    "comment": "This is a comment for Support Page 3."
+                  }
+                ],
+                "comment": "This is a comment for View details Page 3."
+              }
+            ],
+            "comment": "This is a comment for Go to cart Page 2."
+          },
+          {
+            "id": "74039945-7399-4ab8-a6f8-641d8fd793a6",
+            "name": "Go to cart Page 5",
+            "type": "go_to_cart",
+            "next": "4fd1c526-8415-4e9b-8d74-7295d4600dba",
+            "children": [
+              {
+                "id": "7b8ecb8f-90b6-4a85-a935-82dec41c6725",
+                "name": "View details Page 1",
+                "type": "view_details",
+                "next": "86629ec2-5d06-4681-b3c6-ca434ffad18b",
+                "children": [
+                  {
+                    "id": "05acd5f5-0210-4a9f-b14f-9fddd773918c",
+                    "name": "Purchase Page 4",
+                    "type": "purchase",
+                    "next": "bdc3af7a-0712-4a94-950a-6ae140e90225",
+                    "children": [],
+                    "comment": "This is a comment for Purchase Page 4."
+                  }
+                ],
+                "comment": "This is a comment for View details Page 1."
+              },
+              {
+                "id": "da606c5e-2ec7-4305-8b64-1284367f052f",
+                "name": "Support Page 4",
+                "type": "support",
+                "next": null,
+                "children": [],
+                "comment": "This is a comment for Support Page 4."
+              },
+              {
+                "id": "4e550202-5c9b-4440-b653-bcd8c3de0142",
+                "name": "Other Page 1",
+                "type": "other",
+                "next": null,
+                "children": [],
+                "comment": "This is a comment for Other Page 1."
+              }
+            ],
+            "comment": "This is a comment for Go to cart Page 5."
+          },
+          {
+            "id": "a17b1900-9262-4c4e-88b4-b87c3cbaae8a",
+            "name": "Account Page 1",
+            "type": "account",
+            "next": null,
+            "children": [],
+            "comment": "This is a comment for Account Page 1."
+          }
+        ],
+        "comment": "This is a comment for Category Page 5."
+      },
+      {
+        "id": "28b3d734-5725-4189-8266-98a0639c51e2",
+        "name": "Category Page 6",
+        "type": "category",
+        "next": "2d655834-b2ed-4e3b-84ec-52324d01bdca",
+        "children": [],
+        "comment": "This is a comment for Category Page 6."
+      },
+      {
+        "id": "46bd1595-9c0f-4944-8f9b-e34def2b0c14",
+        "name": "Category Page 7",
+        "type": "category",
+        "next": "74039945-7399-4ab8-a6f8-641d8fd793a6",
+        "children": [
+          {
+            "id": "c27a319d-fc98-4cb7-a065-a13361e560e1",
+            "name": "Go to cart Page 1",
+            "type": "go_to_cart",
+            "next": "343786a6-50cb-4826-be38-570d42c6fb98",
+            "children": [
+              {
+                "id": "4fd1c526-8415-4e9b-8d74-7295d4600dba",
+                "name": "View details Page 2",
+                "type": "view_details",
+                "next": "05acd5f5-0210-4a9f-b14f-9fddd773918c",
+                "children": [],
+                "comment": "This is a comment for View details Page 2."
+              },
+              {
+                "id": "5e7cda76-eb0f-4a82-8bd0-9ad1569836f6",
+                "name": "View details Page 5",
+                "type": "view_details",
+                "next": "86629ec2-5d06-4681-b3c6-ca434ffad18b",
+                "children": [
+                  {
+                    "id": "15196ab5-8f9e-4486-8fe6-fd96bf65a334",
+                    "name": "Purchase Page 5",
+                    "type": "purchase",
+                    "next": "ed404ea2-6ec9-4e77-813e-2b46a07b8bf3",
+                    "children": [
+                      {
+                        "id": "ed404ea2-6ec9-4e77-813e-2b46a07b8bf3",
+                        "name": "Order confirmation Page 3",
+                        "type": "order_confirmation",
+                        "next": null,
+                        "children": [],
+                        "comment": "This is a comment for Order confirmation Page 3."
+                      },
+                      {
+                        "id": "eb8da3a1-5963-493d-afce-0a75a28d4192",
+                        "name": "Support Page 1",
+                        "type": "support",
+                        "next": null,
+                        "children": [],
+                        "comment": "This is a comment for Support Page 1."
+                      }
+                    ],
+                    "comment": "This is a comment for Purchase Page 5."
+                  }
+                ],
+                "comment": "This is a comment for View details Page 5."
+              },
+              {
+                "id": "069cd7b6-9ee3-402a-8f93-0cf539380731",
+                "name": "View details Page 8",
+                "type": "view_details",
+                "next": "05acd5f5-0210-4a9f-b14f-9fddd773918c",
+                "children": [],
+                "comment": "This is a comment for View details Page 8."
+              },
+              {
+                "id": "51b214e6-9e99-499a-957a-328b2e809446",
+                "name": "View details Page 10",
+                "type": "view_details",
+                "next": "f1bd5d72-e442-4aa1-a050-36317e9360b1",
+                "children": [
+                  {
+                    "id": "f1bd5d72-e442-4aa1-a050-36317e9360b1",
+                    "name": "Purchase Page 1",
+                    "type": "purchase",
+                    "next": "f8626c46-5cb3-45d9-a065-760f85776426",
+                    "children": [],
+                    "comment": "This is a comment for Purchase Page 1."
+                  },
+                  {
+                    "id": "86629ec2-5d06-4681-b3c6-ca434ffad18b",
+                    "name": "Purchase Page 3",
+                    "type": "purchase",
+                    "next": "bdc3af7a-0712-4a94-950a-6ae140e90225",
+                    "children": [
+                      {
+                        "id": "f8626c46-5cb3-45d9-a065-760f85776426",
+                        "name": "Order confirmation Page 2",
+                        "type": "order_confirmation",
+                        "next": null,
+                        "children": [],
+                        "comment": "This is a comment for Order confirmation Page 2."
+                      }
+                    ],
+                    "comment": "This is a comment for Purchase Page 3."
+                  }
+                ],
+                "comment": "This is a comment for View details Page 10."
+              }
+            ],
+            "comment": "This is a comment for Go to cart Page 1."
+          }
+        ],
+        "comment": "This is a comment for Category Page 7."
+      },
+      {
+        "id": "7e02adf2-60dd-4618-920f-df76ef064b34",
+        "name": "Category Page 8",
+        "type": "category",
+        "next": "b999ab8e-a9a0-40a5-b28b-6d57c8e91878",
+        "children": [],
+        "comment": "This is a comment for Category Page 8."
+      },
+      {
+        "id": "36de643c-bf38-4b08-873a-3a4d2c54c03c",
+        "name": "Category Page 9",
+        "type": "category",
+        "next": "74039945-7399-4ab8-a6f8-641d8fd793a6",
+        "children": [
+          {
+            "id": "b122e86f-d12d-432b-9e2c-9d73b65c9bd3",
+            "name": "Blog Page 3",
+            "type": "blog",
+            "next": null,
+            "children": [],
+            "comment": "This is a comment for Blog Page 3."
+          }
+        ],
+        "comment": "This is a comment for Category Page 9."
+      },
+      {
+        "id": "cc442c30-7c43-47ab-98bb-4730403b4f65",
+        "name": "Category Page 10",
+        "type": "category",
+        "next": "b999ab8e-a9a0-40a5-b28b-6d57c8e91878",
+        "children": [
+          {
+            "id": "8dfb36fc-87f3-4f58-9d02-ae4cc0805f69",
+            "name": "Go to cart Page 4",
+            "type": "go_to_cart",
+            "next": "4fe1e612-f317-4bd3-bc63-7fb4e62b049d",
+            "children": [
+              {
+                "id": "343786a6-50cb-4826-be38-570d42c6fb98",
+                "name": "View details Page 4",
+                "type": "view_details",
+                "next": "f1bd5d72-e442-4aa1-a050-36317e9360b1",
+                "children": [],
+                "comment": "This is a comment for View details Page 4."
+              },
+              {
+                "id": "2cab2e32-2749-4c97-b7c7-cba147948030",
+                "name": "View details Page 9",
+                "type": "view_details",
+                "next": "86629ec2-5d06-4681-b3c6-ca434ffad18b",
+                "children": [],
+                "comment": "This is a comment for View details Page 9."
+              }
+            ],
+            "comment": "This is a comment for Go to cart Page 4."
+          },
+          {
+            "id": "ad978a51-d523-4484-a40d-7a1571e9c28c",
+            "name": "Go to cart Page 6",
+            "type": "go_to_cart",
+            "next": "05173374-470f-4c9e-a81a-38129c2510f5",
+            "children": [
+              {
+                "id": "e7b7e0af-7da0-4b1d-8d34-d0dc7adc4429",
+                "name": "Account Page 3",
+                "type": "account",
+                "next": null,
+                "children": [],
+                "comment": "This is a comment for Account Page 3."
+              },
+              {
+                "id": "6b2572b8-00ae-4719-b58e-0dd88651d53c",
+                "name": "Other Page 2",
+                "type": "other",
+                "next": null,
+                "children": [],
+                "comment": "This is a comment for Other Page 2."
+              }
+            ],
+            "comment": "This is a comment for Go to cart Page 6."
+          },
+          {
+            "id": "3124d403-d0d4-413f-b73a-5902496388cc",
+            "name": "Blog Page 2",
+            "type": "blog",
+            "next": null,
+            "children": [
+              {
+                "id": "fea702d3-a1c1-469e-8f21-e215a9692e06",
+                "name": "Support Page 2",
+                "type": "support",
+                "next": null,
+                "children": [],
+                "comment": "This is a comment for Support Page 2."
+              }
+            ],
+            "comment": "This is a comment for Blog Page 2."
+          }
+        ],
+        "comment": "This is a comment for Category Page 10."
+      }
+    ],
+    "comment": "This is a comment for Landing Page 1."
+  }
+]
